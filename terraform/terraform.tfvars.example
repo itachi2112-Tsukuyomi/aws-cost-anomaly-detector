@@ -1,0 +1,11 @@
+name          = "cost-anomaly"
+region        = "ap-south-1"
+account_label = "test-account"
+
+# AWS India (AISPL) accounts are billed in INR, so thresholds are in rupees.
+min_increase   = 50
+min_daily_cost = 50
+
+# Start in dry-run mode; flip after checking a few nightly reports in Slack/S3.
+dry_run        = true
+require_opt_in = true
